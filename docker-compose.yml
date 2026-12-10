@@ -5,7 +5,7 @@ services:
     restart: unless-stopped
     dns:
       - 1.1.1.1
-      - 1.0.0.1
+      - 8.8.8.8
     environment:
       TZ: ${TIMEZONE}
       GENERIC_TIMEZONE: ${TIMEZONE}
